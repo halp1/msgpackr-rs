@@ -1,0 +1,582 @@
+[
+  {
+    "id": "0000",
+    "name": "0000_nil",
+    "description": "nil (null)"
+  },
+  {
+    "id": "0001",
+    "name": "0001_bool_true",
+    "description": "boolean true"
+  },
+  {
+    "id": "0002",
+    "name": "0002_bool_false",
+    "description": "boolean false"
+  },
+  {
+    "id": "0003",
+    "name": "0003_undefined_value",
+    "description": "undefined"
+  },
+  {
+    "id": "0004",
+    "name": "0004_int_0",
+    "description": "integer 0"
+  },
+  {
+    "id": "0005",
+    "name": "0005_int_1",
+    "description": "integer 1"
+  },
+  {
+    "id": "0006",
+    "name": "0006_int_31",
+    "description": "integer 31"
+  },
+  {
+    "id": "0007",
+    "name": "0007_int_32",
+    "description": "integer 32"
+  },
+  {
+    "id": "0008",
+    "name": "0008_int_63",
+    "description": "integer 63"
+  },
+  {
+    "id": "0009",
+    "name": "0009_int_64",
+    "description": "integer 64"
+  },
+  {
+    "id": "0010",
+    "name": "0010_int_127",
+    "description": "integer 127"
+  },
+  {
+    "id": "0011",
+    "name": "0011_int_128",
+    "description": "integer 128"
+  },
+  {
+    "id": "0012",
+    "name": "0012_int_255",
+    "description": "integer 255"
+  },
+  {
+    "id": "0013",
+    "name": "0013_int_256",
+    "description": "integer 256"
+  },
+  {
+    "id": "0014",
+    "name": "0014_int_65535",
+    "description": "integer 65535"
+  },
+  {
+    "id": "0015",
+    "name": "0015_int_65536",
+    "description": "integer 65536"
+  },
+  {
+    "id": "0016",
+    "name": "0016_int_8388607",
+    "description": "integer 8388607"
+  },
+  {
+    "id": "0017",
+    "name": "0017_int_16777215",
+    "description": "integer 16777215"
+  },
+  {
+    "id": "0018",
+    "name": "0018_int_2147483647",
+    "description": "integer 2147483647"
+  },
+  {
+    "id": "0019",
+    "name": "0019_int_4294967295",
+    "description": "integer 4294967295"
+  },
+  {
+    "id": "0020",
+    "name": "0020_int_9007199254740991",
+    "description": "integer 9007199254740991"
+  },
+  {
+    "id": "0021",
+    "name": "0021_int_neg1",
+    "description": "integer -1"
+  },
+  {
+    "id": "0022",
+    "name": "0022_int_neg32",
+    "description": "integer -32"
+  },
+  {
+    "id": "0023",
+    "name": "0023_int_neg33",
+    "description": "integer -33"
+  },
+  {
+    "id": "0024",
+    "name": "0024_int_neg128",
+    "description": "integer -128"
+  },
+  {
+    "id": "0025",
+    "name": "0025_int_neg129",
+    "description": "integer -129"
+  },
+  {
+    "id": "0026",
+    "name": "0026_int_neg32768",
+    "description": "integer -32768"
+  },
+  {
+    "id": "0027",
+    "name": "0027_int_neg32769",
+    "description": "integer -32769"
+  },
+  {
+    "id": "0028",
+    "name": "0028_int_neg2147483648",
+    "description": "integer -2147483648"
+  },
+  {
+    "id": "0029",
+    "name": "0029_int_neg2147483649",
+    "description": "integer -2147483649"
+  },
+  {
+    "id": "0030",
+    "name": "0030_int_neg9007199254740991",
+    "description": "integer -9007199254740991"
+  },
+  {
+    "id": "0031",
+    "name": "0031_float_0",
+    "description": "float 0"
+  },
+  {
+    "id": "0032",
+    "name": "0032_float_0_5",
+    "description": "float 0.5"
+  },
+  {
+    "id": "0033",
+    "name": "0033_float_1",
+    "description": "float 1"
+  },
+  {
+    "id": "0034",
+    "name": "0034_float_1_5",
+    "description": "float 1.5"
+  },
+  {
+    "id": "0035",
+    "name": "0035_float_-1_5",
+    "description": "float -1.5"
+  },
+  {
+    "id": "0036",
+    "name": "0036_float_1_1",
+    "description": "float 1.1"
+  },
+  {
+    "id": "0037",
+    "name": "0037_float_3_14159",
+    "description": "float 3.14159"
+  },
+  {
+    "id": "0038",
+    "name": "0038_float_1e_100",
+    "description": "float 1e+100"
+  },
+  {
+    "id": "0039",
+    "name": "0039_float_-1e_100",
+    "description": "float -1e+100"
+  },
+  {
+    "id": "0040",
+    "name": "0040_float_null",
+    "description": "float Infinity"
+  },
+  {
+    "id": "0041",
+    "name": "0041_float_null",
+    "description": "float -Infinity"
+  },
+  {
+    "id": "0042",
+    "name": "0042_float_null",
+    "description": "float NaN"
+  },
+  {
+    "id": "0043",
+    "name": "0043_str_empty",
+    "description": "empty string"
+  },
+  {
+    "id": "0044",
+    "name": "0044_str_hello",
+    "description": "short string"
+  },
+  {
+    "id": "0045",
+    "name": "0045_str_31",
+    "description": "31-char string"
+  },
+  {
+    "id": "0046",
+    "name": "0046_str_32",
+    "description": "32-char string (str8)"
+  },
+  {
+    "id": "0047",
+    "name": "0047_str_255",
+    "description": "255-char string (str8)"
+  },
+  {
+    "id": "0048",
+    "name": "0048_str_256",
+    "description": "256-char string (str16)"
+  },
+  {
+    "id": "0049",
+    "name": "0049_str_65535",
+    "description": "65535-char string (str16)"
+  },
+  {
+    "id": "0050",
+    "name": "0050_str_unicode",
+    "description": "unicode string"
+  },
+  {
+    "id": "0051",
+    "name": "0051_bin_empty",
+    "description": "empty binary"
+  },
+  {
+    "id": "0052",
+    "name": "0052_bin_small",
+    "description": "small binary"
+  },
+  {
+    "id": "0053",
+    "name": "0053_bin_255",
+    "description": "255-byte binary"
+  },
+  {
+    "id": "0054",
+    "name": "0054_array_empty",
+    "description": "empty array"
+  },
+  {
+    "id": "0055",
+    "name": "0055_array_small",
+    "description": "small array"
+  },
+  {
+    "id": "0056",
+    "name": "0056_array_15",
+    "description": "15-element fixarray"
+  },
+  {
+    "id": "0057",
+    "name": "0057_array_16",
+    "description": "16-element array16"
+  },
+  {
+    "id": "0058",
+    "name": "0058_array_mixed",
+    "description": "mixed array"
+  },
+  {
+    "id": "0059",
+    "name": "0059_array_nested",
+    "description": "nested array"
+  },
+  {
+    "id": "0060",
+    "name": "0060_map_empty",
+    "description": "empty map"
+  },
+  {
+    "id": "0061",
+    "name": "0061_map_small",
+    "description": "small map"
+  },
+  {
+    "id": "0062",
+    "name": "0062_map_15_keys",
+    "description": "15-key fixmap"
+  },
+  {
+    "id": "0063",
+    "name": "0063_map_16_keys",
+    "description": "16-key map16"
+  },
+  {
+    "id": "0064",
+    "name": "0064_map_nested",
+    "description": "nested map"
+  },
+  {
+    "id": "0065",
+    "name": "0065_map_mixed_vals",
+    "description": "mixed value types"
+  },
+  {
+    "id": "0066",
+    "name": "0066_timestamp_epoch",
+    "description": "timestamp32 of epoch"
+  },
+  {
+    "id": "0067",
+    "name": "0067_timestamp_now",
+    "description": "timestamp64 of 2023-06-15T12:30:00Z"
+  },
+  {
+    "id": "0068",
+    "name": "0068_timestamp_millis",
+    "description": "timestamp64 with milliseconds"
+  },
+  {
+    "id": "0069",
+    "name": "0069_timestamp_before_epoch",
+    "description": "timestamp96 for before-epoch date"
+  },
+  {
+    "id": "0070",
+    "name": "0070_records_first_def",
+    "description": "record extension: first definition of {x,y,z}"
+  },
+  {
+    "id": "0071",
+    "name": "0071_records_reuse",
+    "description": "record extension: reuse of {x,y,z}"
+  },
+  {
+    "id": "0072",
+    "name": "0072_records_new_struct",
+    "description": "record extension: new structure {a,b}"
+  },
+  {
+    "id": "0073",
+    "name": "0073_records_nested",
+    "description": "record extension: nested structures"
+  },
+  {
+    "id": "0074",
+    "name": "0074_records_array_of_structs",
+    "description": "record extension: array of same-structured objects"
+  },
+  {
+    "id": "0075",
+    "name": "0075_records_int_63",
+    "description": "integer 63 with useRecords=true"
+  },
+  {
+    "id": "0076",
+    "name": "0076_records_int_64",
+    "description": "integer 64 with useRecords=true"
+  },
+  {
+    "id": "0077",
+    "name": "0077_records_int_65",
+    "description": "integer 65 with useRecords=true"
+  },
+  {
+    "id": "0078",
+    "name": "0078_records_int_127",
+    "description": "integer 127 with useRecords=true"
+  },
+  {
+    "id": "0079",
+    "name": "0079_records_int_128",
+    "description": "integer 128 with useRecords=true"
+  },
+  {
+    "id": "0080",
+    "name": "0080_norecords_int_63",
+    "description": "integer 63 without records"
+  },
+  {
+    "id": "0081",
+    "name": "0081_norecords_int_64",
+    "description": "integer 64 without records"
+  },
+  {
+    "id": "0082",
+    "name": "0082_norecords_int_65",
+    "description": "integer 65 without records"
+  },
+  {
+    "id": "0083",
+    "name": "0083_norecords_int_127",
+    "description": "integer 127 without records"
+  },
+  {
+    "id": "0084",
+    "name": "0084_norecords_int_128",
+    "description": "integer 128 without records"
+  },
+  {
+    "id": "0085",
+    "name": "0085_more_types_set",
+    "description": "Set extension"
+  },
+  {
+    "id": "0086",
+    "name": "0086_more_types_regexp",
+    "description": "RegExp extension"
+  },
+  {
+    "id": "0087",
+    "name": "0087_more_types_error",
+    "description": "Error extension"
+  },
+  {
+    "id": "0088",
+    "name": "0088_more_types_uint8array",
+    "description": "Uint8Array extension"
+  },
+  {
+    "id": "0089",
+    "name": "0089_more_types_int32array",
+    "description": "Int32Array extension"
+  },
+  {
+    "id": "0090",
+    "name": "0090_more_types_float64array",
+    "description": "Float64Array extension"
+  },
+  {
+    "id": "0091",
+    "name": "0091_more_types_arraybuffer",
+    "description": "ArrayBuffer extension"
+  },
+  {
+    "id": "0092",
+    "name": "0092_more_types_dataview",
+    "description": "DataView extension"
+  },
+  {
+    "id": "0093",
+    "name": "0093_float_1_5_f64",
+    "description": "float64 encoding of 1.5"
+  },
+  {
+    "id": "0094",
+    "name": "0094_float_1_5_f32always",
+    "description": "float32 always encoding of 1.5"
+  },
+  {
+    "id": "0095",
+    "name": "0095_float_1_5_f32decimal",
+    "description": "float32 decimal round encoding of 1.5"
+  },
+  {
+    "id": "0096",
+    "name": "0096_float_1_5_f32fit",
+    "description": "float32 decimal fit encoding of 1.5"
+  },
+  {
+    "id": "0097",
+    "name": "0097_float_1_1_f64",
+    "description": "float64 encoding of 1.1"
+  },
+  {
+    "id": "0098",
+    "name": "0098_float_1_1_f32always",
+    "description": "float32 always encoding of 1.1"
+  },
+  {
+    "id": "0099",
+    "name": "0099_float_1_1_f32decimal",
+    "description": "float32 decimal round encoding of 1.1"
+  },
+  {
+    "id": "0100",
+    "name": "0100_float_1_1_f32fit",
+    "description": "float32 decimal fit encoding of 1.1"
+  },
+  {
+    "id": "0101",
+    "name": "0101_float_3_14159_f64",
+    "description": "float64 encoding of 3.14159"
+  },
+  {
+    "id": "0102",
+    "name": "0102_float_3_14159_f32always",
+    "description": "float32 always encoding of 3.14159"
+  },
+  {
+    "id": "0103",
+    "name": "0103_float_3_14159_f32decimal",
+    "description": "float32 decimal round encoding of 3.14159"
+  },
+  {
+    "id": "0104",
+    "name": "0104_float_3_14159_f32fit",
+    "description": "float32 decimal fit encoding of 3.14159"
+  },
+  {
+    "id": "0105",
+    "name": "0105_float_100_5_f64",
+    "description": "float64 encoding of 100.5"
+  },
+  {
+    "id": "0106",
+    "name": "0106_float_100_5_f32always",
+    "description": "float32 always encoding of 100.5"
+  },
+  {
+    "id": "0107",
+    "name": "0107_float_100_5_f32decimal",
+    "description": "float32 decimal round encoding of 100.5"
+  },
+  {
+    "id": "0108",
+    "name": "0108_float_100_5_f32fit",
+    "description": "float32 decimal fit encoding of 100.5"
+  },
+  {
+    "id": "0109",
+    "name": "0109_structured_clone_shared_ref",
+    "description": "structured clone: shared reference"
+  },
+  {
+    "id": "0110",
+    "name": "0110_uint64_max",
+    "description": "uint64 max raw"
+  },
+  {
+    "id": "0111",
+    "name": "0111_int64_min",
+    "description": "int64 min raw"
+  },
+  {
+    "id": "0112",
+    "name": "0112_deep_nesting",
+    "description": "20-level deep nesting"
+  },
+  {
+    "id": "0113",
+    "name": "0113_large_array_1000",
+    "description": "1000-element array"
+  },
+  {
+    "id": "0114",
+    "name": "0114_str_with_nulls",
+    "description": "string with embedded null bytes"
+  },
+  {
+    "id": "0115",
+    "name": "0115_multi_values",
+    "description": "multiple consecutive values"
+  }
+]
