@@ -1,4 +1,4 @@
-use crate::error::{Error, Result};
+use crate::error::{Result};
 use crate::options::{Float32Mode, PackOptions};
 use crate::value::{typed_array_codes, Value};
 use std::sync::Arc;

@@ -90,7 +90,22 @@ Use `Packer` when you want the **record extension**: compact encoding for repeat
 use msgpackr::{Packer, Value};
 
 let mut packer = Packer::new(); // useRecords = true
+```
 
+Pass options using `Packer::with_options` (equivalent to `new Packr({ ... })` in JS):
+
+```rust
+use msgpackr::{Packer, PackOptions, Float32Mode, Value};
+
+let mut packer = Packer::with_options(PackOptions {
+    use_records: true,
+    more_types: true,
+    use_float32: Float32Mode::DecimalRound,
+    ..Default::default()
+});
+```
+
+```rust
 let user = Value::Map(vec![
     (Value::Str("id".into()),   Value::UInt(1)),
     (Value::Str("name".into()), Value::Str("Alice".into())),
@@ -117,9 +132,18 @@ let decoded = packer.unpack_value(&first)?;
 Or use `Unpacker` for a long-lived stateful decoder (e.g. streaming):
 
 ```rust
-use msgpackr::Unpacker;
+use msgpackr::{Unpacker, UnpackOptions};
 
-let unpacker = Unpacker::new(); // matches Packer::new()
+// Default options
+let unpacker = Unpacker::new();
+
+// With options (equivalent to new Unpackr({ ... }) in JS)
+let unpacker = Unpacker::with_options(UnpackOptions {
+    use_records: true,
+    maps_as_objects: true,
+    ..Default::default()
+});
+
 let val = unpacker.unpack(&bytes)?;
 ```
 
@@ -140,11 +164,12 @@ let user: User = from_slice(&bytes)?;
 
 ## Pack / unpack options
 
+Options can be passed to the one-shot functions **or** to stateful `Packer`/`Unpacker` via `with_options`.
+
 ### `PackOptions`
 
 ```rust
-use msgpackr::{pack_with_opts, Value};
-use msgpackr::options::{PackOptions, Float32Mode};
+use msgpackr::{pack_with_opts, Packer, PackOptions, Float32Mode, Value};
 
 let opts = PackOptions {
     use_records: false,
@@ -154,7 +179,11 @@ let opts = PackOptions {
     ..Default::default()
 };
 
+// One-shot
 let bytes = pack_with_opts(&Value::F64(1.5), &opts)?;
+
+// Stateful (equivalent to new Packr({ ... }) in JS)
+let mut packer = Packer::with_options(opts);
 ```
 
 **`Float32Mode` values:**
@@ -169,13 +198,18 @@ let bytes = pack_with_opts(&Value::F64(1.5), &opts)?;
 ### `UnpackOptions`
 
 ```rust
-use msgpackr::{unpack_opts, options::UnpackOptions};
+use msgpackr::{unpack_opts, Unpacker, UnpackOptions};
 
 let opts = UnpackOptions {
     maps_as_objects: true, // default — decode maps as ordered (key, value) pairs
     ..Default::default()
 };
+
+// One-shot
 let val = unpack_opts(&bytes, &opts)?;
+
+// Stateful (equivalent to new Unpackr({ ... }) in JS)
+let unpacker = Unpacker::with_options(opts);
 ```
 
 ---
